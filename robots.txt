@@ -7,9 +7,11 @@ Allow: /en/
 
 Allow: /en/tags/spark/
 
-Allow: /en/2026/05/01/spark-v4.x-features-variant-data-type/
+Allow: /en/2026/05/18/spark-v4.x-features-spark-declarative-pipelines/
 
 Allow: /en/tags/
+
+Allow: /en/2026/05/01/spark-v4.x-features-variant-data-type/
 
 Allow: /en/2026/04/07/spark-v4.x-features-sql-scripts-session-and-ansi-compliance/
 
