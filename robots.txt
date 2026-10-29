@@ -87,6 +87,12 @@ Allow: /en/tags/git/
 
 Allow: /en/2023/03/27/git-operations-branch-focus/
 
+Allow: /en/tags/hugo/
+
+Allow: /en/2022/05/29/setting-up-a-website-with-hugo-and-github-actions/
+
+Allow: /en/tags/web/
+
 Allow: /en/tags/opensuse/
 
 Allow: /en/tags/tips/
@@ -97,11 +103,7 @@ Allow: /en/2019/10/20/installing-nextcloud-on-a-synology-nas/
 
 Allow: /en/2019/06/24/git-operations/
 
-Allow: /en/tags/hugo/
-
 Allow: /en/2019/04/28/setting-up-a-website-with-hugo-github-and-travis/
-
-Allow: /en/tags/web/
 
 Allow: /en/2019/04/25/create-a-website-with-hugo/
 
